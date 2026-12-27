@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffdf8">
+  <meta name="description" content="Discover elegant jewelry in our curated online collection.">
+  <title>Bijoux — Jewelry collection</title>
+  <link rel="icon" href="logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A little sparkle, a lot of love <span>✦</span> Discover the collection</div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Bijoux home">
+      <img src="logo.jpeg" alt="Bijoux">
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#collection">Shop</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button search-toggle" aria-label="Search products">⌕</button>
+      <button class="cart-link" type="button" aria-label="Open shopping bag">
+        Bag <span class="cart-count" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" src="diamond-BG.jpg" alt="Elegant diamond jewelry collection">
+      <div class="hero-copy">
+        <span class="eyebrow">Made for your moments</span>
+        <h1>Jewelry that<br>feels like you.</h1>
+        <p>Timeless details to make every day shine.</p>
+        <a class="button" href="#collection">Explore collection <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="benefits" id="about" aria-label="Our service">
+      <div>
+        <span class="benefit-icon">✧</span>
+        <p><strong>Thoughtful details</strong><small>Pieces chosen with care</small></p>
+      </div>
+      <div>
+        <span class="benefit-icon">♡</span>
+        <p><strong>Here to help</strong><small>Friendly support, always</small></p>
+      </div>
+      <div>
+        <span class="benefit-icon">◇</span>
+        <p><strong>Easy ordering</strong><small>Simple and secure checkout</small></p>
+      </div>
+    </section>
+
+    <section class="categories section-wrap" id="categories">
+      <div class="section-heading">
+        <span class="eyebrow">Find your favorite</span>
+        <h2>Shop by category</h2>
+      </div>
+
+      <div class="category-grid">
+        <a class="category-card" href="#collection" data-filter="necklace">
+          <img src="img2.jpeg" alt="Necklace collection">
+          <span>Necklaces <b>↗</b></span>
+        </a>
+        <a class="category-card" href="#collection" data-filter="bracelet">
+          <img src="img22.jpeg" alt="Bracelet collection">
+          <span>Bracelets <b>↗</b></span>
+        </a>
+        <a class="category-card" href="#collection" data-filter="earrings">
+          <img src="img15.jpeg" alt="Earring collection">
+          <span>Earrings <b>↗</b></span>
+        </a>
+        <a class="category-card" href="#collection" data-filter="accessory">
+          <img src="img11.jpeg" alt="Jewelry accessories">
+          <span>Accessories <b>↗</b></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="collection-heading">
+        <div class="section-heading">
+          <span class="eyebrow">A little something special</span>
+          <h2>Our collection</h2>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter active" data-filter="all">All pieces</button>
+          <button class="filter" data-filter="necklace">Necklaces</button>
+          <button class="filter" data-filter="bracelet">Bracelets</button>
+          <button class="filter" data-filter="earrings">Earrings</button>
+          <button class="filter" data-filter="accessory">Accessories</button>
+        </div>
+      </div>
+
+      <label class="search-box" hidden>
+        <span>⌕</span>
+        <input type="search" placeholder="Search the collection" aria-label="Search products">
+        <button class="search-close" aria-label="Close search">×</button>
+      </label>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="necklace" data-name="Pink drop necklace">
+          <div class="product-image">
+            <img src="img1.jpeg" alt="Pink stone pendant necklace" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Pink Drop Necklace</h3><span>100 MAD</span></div>
+        </article>
+
+        <article class="product-card" data-category="necklace" data-name="Floral necklace">
+          <div class="product-image">
+            <img src="necklage.png" alt="Gold floral necklace" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Floral Necklace</h3><span>100 MAD</span></div>
+        </article>
+
+        <article class="product-card" data-category="necklace" data-name="Silver lariat necklace">
+          <div class="product-image">
+            <img src="necklage2.jfif" alt="Silver lariat necklace" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Silver Lariat Necklace</h3><span>100 MAD</span></div>
+        </article>
+
+        <article class="product-card" data-category="necklace" data-name="Layered pearl necklace">
+          <div class="product-image">
+            <img src="necklage3.png" alt="Layered pearl necklace" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Layered Pearl Necklace</h3><span>100 MAD</span></div>
+        </article>
+
+        <article class="product-card" data-category="necklace" data-name="Crystal statement necklace">
+          <div class="product-image">
+            <img src="necklage4.jfif" alt="Crystal statement necklace" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Crystal Statement Necklace</h3><span>100 MAD</span></div>
+        </article>
+
+        <article class="product-card" data-category="necklace" data-name="Golden necklace">
+          <div class="product-image">
+            <img src="necklage5.png" alt="Golden necklace" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Golden Necklace</h3><span>100 MAD</span></div>
+        </article>
+
+        <article class="product-card" data-category="necklace" data-name="Delicate necklace">
+          <div class="product-image">
+            <img src="necklage6.png" alt="Delicate necklace" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Delicate Necklace</h3><span>100 MAD</span></div>
+        </article>
+
+        <article class="product-card" data-category="bracelet" data-name="Golden bracelet">
+          <div class="product-image">
+            <img src="img22.jpeg" alt="Golden bracelet" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Golden Bracelet</h3><span>100 MAD</span></div>
+        </article>
+
+        <article class="product-card" data-category="earrings" data-name="Elegant earrings">
+          <div class="product-image">
+            <img src="img15.jpeg" alt="Elegant earrings" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Elegant Earrings</h3><span>100 MAD</span></div>
+        </article>
+        <article class="product-card" data-category="earrings" data-name="Elegant earrings">
+          <div class="product-image">
+            <img src="img16.jpeg" alt="Elegant earrings" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Elegant Earrings</h3><span>100 MAD</span></div>
+        </article>
+        <article class="product-card" data-category="earrings" data-name="Elegant earrings">
+          <div class="product-image">
+            <img src="img14.jpeg" alt="Elegant earrings" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Elegant Earrings</h3><span>100 MAD</span></div>
+        </article>
+        <article class="product-card" data-category="earrings" data-name="Elegant earrings">
+          <div class="product-image">
+            <img src="img13.jpeg" alt="Elegant earrings" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Elegant Earrings</h3><span>100 MAD</span></div>
+        </article>
+
+        <article class="product-card" data-category="accessory" data-name="Decorative headpiece">
+          <div class="product-image">
+            <img src="img11.jpeg" alt="Decorative headpiece" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Decorative Headpiece</h3><span>100 MAD</span></div>
+        </article>
+        <article class="product-card" data-category="accessory" data-name="Decorative headpiece">
+          <div class="product-image">
+            <img src="img10.jpeg" alt="Decorative headpiece" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Decorative Headpiece</h3><span>100 MAD</span></div>
+        </article>
+        <article class="product-card" data-category="accessory" data-name="Decorative headpiece">
+          <div class="product-image">
+            <img src="img12.jpeg" alt="Decorative headpiece" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Decorative Headpiece</h3><span>100 MAD</span></div>
+        </article>
+
+        <article class="product-card" data-category="bracelet" data-name="Classic bracelet">
+          <div class="product-image">
+            <img src="img20.jpeg" alt="Classic bracelet" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Classic Bracelet</h3><span>100 MAD</span></div>
+        </article>
+
+        <article class="product-card" data-category="necklace" data-name="Crystal necklace">
+          <div class="product-image">
+            <img src="img4.jpeg" alt="Crystal necklace" loading="lazy">
+            <span class="tag">New</span>
+            <button class="add-button" type="button">Add to bag</button>
+          </div>
+          <div class="product-info"><h3>Crystal Necklace</h3><span>100 MAD</span></div>
+        </article>
+      </div>
+
+      <p class="empty-state" hidden>No pieces found. Try another search.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">Bijoux</a>
+    <p>Little details. Lasting memories.</p>
+    <a href="#home">Back to top ↑</a>
+    <small>© <span id="year"></span> Bijoux. All rights reserved.</small>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <div class="bag-overlay" hidden>
+    <section class="bag-panel" role="dialog" aria-modal="true" aria-labelledby="bag-title">
+      <div class="bag-heading">
+        <h2 id="bag-title">Your bag</h2>
+        <button class="bag-close" type="button" aria-label="Close shopping bag">×</button>
+      </div>
+      <div class="bag-items"></div>
+      <div class="bag-empty">Your bag is waiting for a little sparkle.</div>
+      <div class="bag-summary"><span>Subtotal</span><strong class="bag-total">0 MAD</strong></div>
+      <button type="button" class="continue-shopping">Continue shopping</button>
+      <p class="bag-note">To place an order, please contact us directly.</p>
+    </section>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
