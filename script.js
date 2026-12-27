@@ -9,6 +9,12 @@ let query = '';
 let toastTimer;
 
 function renderBag() {
+  bag.forEach(item => {
+    if (!item.price) {
+      const card = products.find(product => product.querySelector('img').getAttribute('src') === item.image);
+      item.price = Number(card?.dataset.price || 50);
+    }
+  });
   count.textContent = bag.reduce((total, item) => total + item.quantity, 0);
 
   document.querySelector('.bag-items').innerHTML = bag.map(item => `
@@ -16,20 +22,16 @@ function renderBag() {
       <img src="${item.image}" alt="">
       <div>
         <strong>${item.name}</strong>
-        <small>${item.quantity} × 100 MAD</small>
+        <small>${item.quantity} × ${item.price} MAD</small>
       </div>
       <button type="button" class="remove-item"
-        data-name="${item.name}" aria-label="Remove ${item.name}">×</button>
+        data-image="${item.image}" aria-label="Remove ${item.name}">×</button>
     </div>
   `).join('');
 
   document.querySelector('.bag-empty').hidden = bag.length > 0;
 
-  const total = bag.reduce(
-    (sum, item) => sum + item.quantity * 100,
-    0
-  );
-
+  const total = bag.reduce((sum, item) => sum + item.quantity * item.price, 0);
   document.querySelector('.bag-total').textContent = `${total} MAD`;
   localStorage.setItem('bijoux-bag', JSON.stringify(bag));
 }
@@ -81,14 +83,17 @@ document.querySelectorAll('.add-button').forEach(button => {
   button.addEventListener('click', () => {
     const card = button.closest('.product-card');
     const name = card.querySelector('h3').textContent;
-    const existing = bag.find(item => item.name === name);
+    const image = card.querySelector('img').getAttribute('src');
+    const price = Number(card.dataset.price);
+    const existing = bag.find(item => item.image === image);
 
     if (existing) {
       existing.quantity++;
     } else {
       bag.push({
         name,
-        image: card.querySelector('img').getAttribute('src'),
+        image,
+        price,
         quantity: 1
       });
     }
@@ -132,7 +137,7 @@ document.querySelector('.bag-items').addEventListener('click', event => {
 
   if (!button) return;
 
-  bag = bag.filter(item => item.name !== button.dataset.name);
+  bag = bag.filter(item => item.image !== button.dataset.image);
   renderBag();
 });
 
